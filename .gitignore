@@ -43,3 +43,6 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+firebase.exe  
+node_installer.msi  
+firepit-log.txt  

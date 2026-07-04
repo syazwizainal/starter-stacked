@@ -1,14 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:golden_toolkit/golden_toolkit.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:uniconfess/app/app.locator.dart';
-import 'package:uniconfess/ui/views/home/home_view.dart';
+import 'package:uniconfess/ui/views/bottom_navbar/bottom_navbar_view.dart';
 
 void main() {
-  setUpAll(() => setupLocator());
+  setUpAll(() async {
+    SharedPreferences.setMockInitialValues({});
+    await setupLocator();
+  });
   tearDownAll(() => locator.reset());
 
-  testGoldens('HomeView - default state', (tester) async {
+  testGoldens('BottomNavbarView - default state', (tester) async {
     await loadAppFonts();
 
     // Set device pixel ratio and size
@@ -18,7 +22,10 @@ void main() {
     await tester.pumpWidget(
       const MediaQuery(
         data: MediaQueryData(size: Size(393, 852), devicePixelRatio: 1.0),
-        child: MaterialApp(debugShowCheckedModeBanner: false, home: HomeView()),
+        child: MaterialApp(
+          debugShowCheckedModeBanner: false,
+          home: BottomNavbarView(),
+        ),
       ),
     );
 

@@ -10,6 +10,7 @@ import 'package:flutter/material.dart' as _i4;
 import 'package:mockito/mockito.dart' as _i1;
 import 'package:mockito/src/dummies.dart' as _i3;
 import 'package:stacked_services/stacked_services.dart' as _i2;
+import 'package:uniconfess/services/local_storage_service.dart' as _i7;
 
 // ignore_for_file: type=lint
 // ignore_for_file: avoid_redundant_argument_values
@@ -683,4 +684,86 @@ class MockDialogService extends _i1.Mock implements _i2.DialogService {
         ),
         returnValueForMissingStub: null,
       );
+}
+
+/// A class which mocks [LocalStorageService].
+///
+/// See the documentation for Mockito's code generation for more information.
+class MockLocalStorageService extends _i1.Mock
+    implements _i7.LocalStorageService {
+  @override
+  bool get isDarkMode => (super.noSuchMethod(
+        Invocation.getter(#isDarkMode),
+        returnValue: false,
+        returnValueForMissingStub: false,
+      ) as bool);
+
+  @override
+  String get language => (super.noSuchMethod(
+        Invocation.getter(#language),
+        returnValue: _i3.dummyValue<String>(
+          this,
+          Invocation.getter(#language),
+        ),
+        returnValueForMissingStub: _i3.dummyValue<String>(
+          this,
+          Invocation.getter(#language),
+        ),
+      ) as String);
+
+  @override
+  set themeColor(int? val) => super.noSuchMethod(
+        Invocation.setter(
+          #themeColor,
+          val,
+        ),
+        returnValueForMissingStub: null,
+      );
+
+  @override
+  set isDarkMode(bool? val) => super.noSuchMethod(
+        Invocation.setter(
+          #isDarkMode,
+          val,
+        ),
+        returnValueForMissingStub: null,
+      );
+
+  @override
+  set language(String? val) => super.noSuchMethod(
+        Invocation.setter(
+          #language,
+          val,
+        ),
+        returnValueForMissingStub: null,
+      );
+
+  @override
+  set sharedToken(String? val) => super.noSuchMethod(
+        Invocation.setter(
+          #sharedToken,
+          val,
+        ),
+        returnValueForMissingStub: null,
+      );
+
+  @override
+  _i5.Future<void> init() => (super.noSuchMethod(
+        Invocation.method(
+          #init,
+          [],
+        ),
+        returnValue: _i5.Future<void>.value(),
+        returnValueForMissingStub: _i5.Future<void>.value(),
+      ) as _i5.Future<void>);
+
+  @override
+  _i5.Future<void> clearAll() => (super.noSuchMethod(
+        Invocation.method(
+          #clearAll,
+          [],
+        ),
+        returnValue: _i5.Future<void>.value(),
+        returnValueForMissingStub: _i5.Future<void>.value(),
+      ) as _i5.Future<void>);
 }

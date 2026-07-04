@@ -12,6 +12,13 @@ import 'package:stacked_services/src/dialog/dialog_service.dart';
 import 'package:stacked_services/src/navigation/navigation_service.dart';
 import 'package:stacked_shared/stacked_shared.dart';
 
+import '../services/analytics_service.dart';
+import '../services/api/api_service.dart';
+import '../services/connectivity_service.dart';
+import '../services/local_storage_service.dart';
+import '../services/push_notification_service.dart';
+import '../services/remote_config_service.dart';
+
 final locator = StackedLocator.instance;
 
 Future<void> setupLocator(
@@ -24,4 +31,19 @@ Future<void> setupLocator(
   locator.registerLazySingleton(() => BottomSheetService());
   locator.registerLazySingleton(() => DialogService());
   locator.registerLazySingleton(() => NavigationService());
+  final localStorageService = LocalStorageService();
+  await localStorageService.init();
+  locator.registerSingleton(localStorageService);
+
+  locator.registerLazySingleton(() => AnalyticsService());
+  final pushNotificationService = PushNotificationService();
+  await pushNotificationService.init();
+  locator.registerSingleton(pushNotificationService);
+
+  final remoteConfigService = RemoteConfigService();
+  await remoteConfigService.init();
+  locator.registerSingleton(remoteConfigService);
+
+  locator.registerLazySingleton(() => ConnectivityService());
+  locator.registerLazySingleton(() => ApiService());
 }
