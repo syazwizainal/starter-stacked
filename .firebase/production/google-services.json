@@ -1,0 +1,83 @@
+{
+  "project_info": {
+    "project_number": "522260288896",
+    "project_id": "uniconfess-prod",
+    "storage_bucket": "uniconfess-prod.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:522260288896:android:f63a86f2c068bdccea9d65",
+        "android_client_info": {
+          "package_name": "com.uniconfess.uc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "522260288896-dmv5n6533s910pkbqlipr3sa25co0ulq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWeifGSsldb0BI69jlYpvHd2UY0QLGH18"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "522260288896-dmv5n6533s910pkbqlipr3sa25co0ulq.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "522260288896-0fbot5ul30goj591j2epshpd03qhogn4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.uniconfess.uc"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:522260288896:android:28586f14049cd4ffea9d65",
+        "android_client_info": {
+          "package_name": "com.uniconfess.yourapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "522260288896-dmv5n6533s910pkbqlipr3sa25co0ulq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWeifGSsldb0BI69jlYpvHd2UY0QLGH18"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "522260288896-dmv5n6533s910pkbqlipr3sa25co0ulq.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "522260288896-0fbot5ul30goj591j2epshpd03qhogn4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.uniconfess.uc"
+              }
+            }
+          ]
+        }
+      },
+      "admob_app_id": "ca-app-pub-4303883186515343~2298350491"
+    }
+  ],
+  "configuration_version": "1"
+}

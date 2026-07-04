@@ -1,0 +1,45 @@
+ide: "vscode"
+app:
+  android:
+    icon: "assets/app_icon/app_icon.png"
+
+  ios:
+    icon: "assets/app_icon/app_icon.png"
+  macos:
+    icon: "assets/app_icon/app_icon.png"
+flavors:
+  staging:
+    app:
+      name: "UniConfess Staging"
+    android:
+      applicationId: "com.uniconfess.staging"
+      firebase:
+        config: ".firebase/staging/google-services.json"
+      icon: "assets/app_icon/app_icon.png"
+
+    ios:
+      bundleId: "com.uniconfess.staging"
+      firebase:
+        config: ".firebase/staging/GoogleService-Info.plist"
+      icon: "assets/app_icon/app_icon.png"
+    macos:
+      bundleId: "com.uniconfess.staging"
+      icon: "assets/app_icon/app_icon.png"
+
+  production:
+    app:
+      name: "UniConfess"
+    android:
+      applicationId: "com.uniconfess.uc"
+      firebase:
+        config: ".firebase/production/google-services.json"
+      icon: "assets/app_icon/app_icon.png"
+
+    ios:
+      bundleId: "com.uniconfess.uc"
+      firebase:
+        config: ".firebase/production/GoogleService-Info.plist"
+      icon: "assets/app_icon/app_icon.png"
+    macos:
+      bundleId: "com.uniconfess.uc"
+      icon: "assets/app_icon/app_icon.png"
