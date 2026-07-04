@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "601793985992",
+    "project_id": "uniconfess-stag",
+    "storage_bucket": "uniconfess-stag.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:601793985992:android:61bbed346f96e1326b14fd",
+        "android_client_info": {
+          "package_name": "com.uniconfess.staging"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "601793985992-sviln37g9m11e6066toisr5849jnukk4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdR9WuIpqVWanC-Sh_OMfG73eJe0YJMIg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "601793985992-sviln37g9m11e6066toisr5849jnukk4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "601793985992-c05q4f8t7oklvu0ac0tafquor5gqkjvr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.uniconfess.staging"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

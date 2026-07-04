@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "UniConfess Staging Debug",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "debug",
+      "args": ["--flavor", "staging"],
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "UniConfess Staging Release",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release",
+      "args": ["--flavor", "staging"],
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "UniConfess Debug",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "debug",
+      "args": ["--flavor", "production"],
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "UniConfess Release",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release",
+      "args": ["--flavor", "production"],
+      "program": "lib/main.dart"
+    }
+  ]
+}

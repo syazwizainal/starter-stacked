@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>522260288896-0fbot5ul30goj591j2epshpd03qhogn4.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.522260288896-0fbot5ul30goj591j2epshpd03qhogn4</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>522260288896-pq6i6gtaqgb3rlo0pnq237nc5svhst84.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDuwOs7oLCpNT7peAFTX_vv92-zgQtY8Ls</string>
+	<key>GCM_SENDER_ID</key>
+	<string>522260288896</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.uniconfess.uc</string>
+	<key>PROJECT_ID</key>
+	<string>uniconfess-prod</string>
+	<key>STORAGE_BUCKET</key>
+	<string>uniconfess-prod.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:522260288896:ios:f4987adf05357581ea9d65</string>
+</dict>
+</plist>
